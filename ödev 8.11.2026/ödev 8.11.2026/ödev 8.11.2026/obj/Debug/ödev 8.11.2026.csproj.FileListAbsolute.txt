@@ -1,0 +1,7 @@
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\obj\Debug\ödev 8.11.2026.csproj.AssemblyReference.cache
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\obj\Debug\ödev 8.11.2026.csproj.CoreCompileInputs.cache
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\bin\Debug\ödev 8.11.2026.exe.config
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\bin\Debug\ödev 8.11.2026.exe
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\bin\Debug\ödev 8.11.2026.pdb
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\obj\Debug\ödev 8.11.2026.exe
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\ödev 8.11.2026\ödev 8.11.2026\ödev 8.11.2026\obj\Debug\ödev 8.11.2026.pdb
