@@ -1,0 +1,7 @@
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\beyhu\Desktop\Ödevler\Oyun Motorlarına Giriş\Ödev\odevler\ödev 25.10.2026\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
