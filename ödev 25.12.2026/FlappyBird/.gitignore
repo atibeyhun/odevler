@@ -1,0 +1,16 @@
+# Unity tarafından otomatik oluşturulan klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# IDE dosyaları
+.vs/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
